@@ -112,6 +112,12 @@ Risk everything to win ₹100
 
 </details>
 
+## QB64 Monte Carlo Simulator
+
+The repository includes a standalone QB64 simulator for repeated Flat Bet and Martingale runs using the same even-money probability model as the ESP32 project. It compares bankroll outcomes and plots a representative run. Monte Carlo results illustrate the model statistically; they do not prove that every finite session loses.
+
+See [simulations/qb64/README.md](simulations/qb64/README.md) for setup, controls, assumptions, and statistic definitions.
+
 ## Usage
 
 ### Button Controls
